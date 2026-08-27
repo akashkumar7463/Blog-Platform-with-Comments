@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Inkwell Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar"><a class="brand" href="#">inkwell<span>.</span></a><nav><a href="#latest">Latest</a><a href="#about">About</a></nav><div id="auth-area"><button class="text-button" data-action="login">Sign in</button><button class="button small" data-action="register">Join inkwell</button></div></header>
+  <main>
+    <section class="hero"><div class="eyebrow">A living collection of ideas <i></i> 2026</div><h1>Make space<br>for <em>thought.</em></h1><p class="hero-copy">A quieter corner of the internet for curious people to share what they are learning, making, and noticing.</p><a class="scroll-link" href="#latest">Explore the journal <span>↓</span></a></section>
+    <section class="featured" id="latest"><div class="section-label"><span>01</span><span>Latest from the journal</span></div><div id="posts" class="post-grid"><div class="loading">Gathering the latest thoughts...</div></div></section>
+    <section class="join-band" id="about"><div><div class="eyebrow">Your turn</div><h2>What’s on<br>your mind?</h2></div><div><p>Write honestly. Read generously. Add something worth keeping to the common record.</p><button class="button" data-action="write">Start writing <span>↗</span></button></div></section>
+  </main>
+  <footer><span>inkwell<span class="orange">.</span></span><span>Made for considered thoughts.</span><span>© 2026</span></footer>
+  <div id="modal-root"></div><div id="toast" class="toast"></div><script src="/app.js"></script>
+</body></html>
